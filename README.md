@@ -17,8 +17,8 @@ A modular collection of custom mods, tools, and technical documentation for **Re
 
 * **Resident Evil 4 Ultimate HD Edition** (Steam / PC)
 * Compatible with `re4_tweaks` and modern community toolsets.
-*
-* ## Legal & Disclaimer
+
+## Legal & Disclaimer
 
 * Resident Evil 4, characters, textures, sounds, and assets are trademarks and copyright of Capcom Co., Ltd.
 * This repository contains educational materials, open-source community utilities, and personal modifications created under non-commercial fair use.
